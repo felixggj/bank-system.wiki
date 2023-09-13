@@ -12,7 +12,7 @@ This component provides the user interface for the bank system. It is developed 
 - **App.vue**: The main Vue component that serves as the entry point for the application.
 - **router**: This module manages the routing for the application, directing users to the appropriate components based on the URL.
 
-### Infrastructure
+#### Infrastructure
 This component contains the infrastructure-as-code files, which are essential for deploying the application to cloud platforms, specifically Azure. The infrastructure is defined using Bicep, a domain-specific language for deploying Azure resources declaratively. The main files include:
 - **app-service.bicep**: This file defines the Azure App Service resources required to host both the frontend and backend components of the bank system.
 - **dev.parameters.json**: This file contains the parameters for deploying the infrastructure in a development environment.
