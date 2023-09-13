@@ -19,11 +19,12 @@ This component contains the infrastructure-as-code files, which are essential fo
 
 The bank system is designed to be scalable, secure, and easy to deploy. It leverages modern technologies and best practices to ensure a seamless experience for both developers and end-users.
 
-## 2. Constrains
+## 2. Constraints
 
 The bank system, as outlined in the provided GitHub repository, operates within certain constraints that are essential for its functionality and deployment:
 
-**Environment Configuration**: The backend system uses environment variables to determine its operational mode. It can run in:Local mode (`local`)
+**Environment Configuration**: The backend system uses environment variables to determine its operational mode. It can run in:
+* Local mode (`local`)
 * Development mode (`dev`)
 * GitHub CI mode (`ghci`)
 * Production mode (default if none of the above)
