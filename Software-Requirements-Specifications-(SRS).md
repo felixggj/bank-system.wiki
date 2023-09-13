@@ -21,17 +21,30 @@ The bank system is designed to be scalable, secure, and easy to deploy. It lever
 
 ## 2. Constrains
 
-Constraints are conditions outside the control of the project that limit the design alternatives. Some of the high-level constraints that might influence the design of the software include:
+The bank system, as outlined in the provided GitHub repository, operates within certain constraints that are essential for its functionality and deployment:
 
-- **Availability of a hardware/software platform**: The software might be designed to run on specific hardware or software platforms, and any changes or unavailability of these platforms can pose a constraint.
+**Environment Configuration**: The backend system uses environment variables to determine its operational mode. It can run in:
+    - Local mode (`local`)
+    - Development mode (`dev`)
+    - GitHub CI mode (`ghci`)
+    - Production mode (default if none of the above)
 
-- **Developments in technology**: Rapid advancements in technology can influence the design and functionality of the software. The software should be designed keeping in mind the current technological landscape and potential future developments.
+**Database Constraints**: The backend system is designed to interact with a database, and specific environment variables such as `DBHOST`, `DBNAME`, `DBPASS`, and `DBUSER` are essential for its operation.
 
-- **Availability of personnel**: The availability of skilled personnel can be a constraint, especially if specialized skills are required for certain aspects of the software development.
+**Infrastructure Constraints**:
+    - The system's infrastructure is designed for deployment on Azure.
+    - The application's backend (`ie-bank-api-dev`) runs on Python 3.11, while the frontend (`ie-bank-dev`) operates on Node 18 LTS.
+    - The infrastructure is set up to run in a `nonprod` environment by default, as indicated in the `dev.parameters.json` file.
+    - The default location for deployment is set to `North Europe`.
 
-- **Availability of specific equipment**: The software might require specific equipment for its operation, and the unavailability of such equipment can pose challenges.
+**Frontend Constraints**: The frontend of the application is developed using Vue.js and relies on specific libraries and configurations, including BootstrapVue.
 
-These constraints are conditions that are outside the direct control of the development team but can significantly influence the design and functionality of the software. It's crucial for the development and DevOps teams to be aware of these constraints to ensure the successful deployment and operation of the software.
+**Backend Constraints**: The backend system is developed using Flask and relies on SQLAlchemy for database operations. It also uses CORS for handling cross-origin requests.
+
+**Testing Constraints**: The system has both functional and unit tests. The functional tests focus on route responses, while the unit tests ensure the correct creation of bank accounts.
+
+These constraints provide a framework within which the bank system operates and are essential for its correct functionality and deployment. It's crucial for DevOps and Software Engineers to be aware of these constraints to ensure the successful deployment and operation of the system.
+
 
 ## 3. General System Description
 ### System
