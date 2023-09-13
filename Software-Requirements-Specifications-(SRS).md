@@ -20,6 +20,19 @@ This component contains the infrastructure-as-code files, which are essential fo
 The bank system is designed to be scalable, secure, and easy to deploy. It leverages modern technologies and best practices to ensure a seamless experience for both developers and end-users.
 
 ## 2. Constrains
+
+Constraints are conditions outside the control of the project that limit the design alternatives. Some of the high-level constraints that might influence the design of the software include:
+
+- **Availability of a hardware/software platform**: The software might be designed to run on specific hardware or software platforms, and any changes or unavailability of these platforms can pose a constraint.
+
+- **Developments in technology**: Rapid advancements in technology can influence the design and functionality of the software. The software should be designed keeping in mind the current technological landscape and potential future developments.
+
+- **Availability of personnel**: The availability of skilled personnel can be a constraint, especially if specialized skills are required for certain aspects of the software development.
+
+- **Availability of specific equipment**: The software might require specific equipment for its operation, and the unavailability of such equipment can pose challenges.
+
+These constraints are conditions that are outside the direct control of the development team but can significantly influence the design and functionality of the software. It's crucial for the development and DevOps teams to be aware of these constraints to ensure the successful deployment and operation of the software.
+
 ## 3. General System Description
 ### System
 ### System Architecture design
