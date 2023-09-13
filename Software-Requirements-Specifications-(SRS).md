@@ -1,7 +1,5 @@
 ## 1. Introduction
 
-## Introduction
-
 This bank system is a comprehensive solution designed to manage bank accounts. It is structured into three main components:
 
 #### Backend
