@@ -47,9 +47,48 @@ These constraints provide a framework within which the bank system operates and 
 
 
 ## 3. General System Description
-### System
-### System Architecture design
-### Release strategy & environments design
+
+The bank system is a comprehensive solution designed to manage bank accounts, offering both a frontend user interface and a backend API for handling data operations.
+
+#### System
+
+The bank system is divided into three primary components:
+
+- **Backend (`iebank_api`)**: This is the heart of the system, built using Flask. It manages the business logic, data models, and API routes.
+  
+- **Frontend**: Developed using Vue.js, this component provides the user interface, allowing users to interact with their bank accounts.
+  
+- **Infrastructure**: Contains the infrastructure-as-code files, essential for deploying the application to Azure.
+
+#### System Architecture Design
+
+- **Backend**:
+  - The backend initializes using environment variables to determine its operational mode.
+  - It uses SQLAlchemy for database operations and Flask for defining API routes.
+  - CORS is implemented to handle cross-origin requests.
+
+- **Frontend**:
+  - The frontend is structured around Vue components.
+  - It uses VueRouter for managing routes, directing users to the appropriate components.
+  - BootstrapVue is integrated for UI components.
+
+- **Infrastructure**:
+  - The infrastructure is defined using Bicep, a domain-specific language for Azure.
+  - It specifies the resources required for both frontend and backend components.
+  - Environment-specific parameters are defined in `dev.parameters.json`.
+
+#### Release Strategy & Environments Design
+
+- **Backend**:
+  - The backend can operate in various modes: local, development, GitHub CI, and production. This flexibility allows for different configurations based on the deployment environment.
+
+- **Infrastructure**:
+  - The infrastructure is designed for deployment on Azure, with parameters specified for a `nonprod` environment in the `dev.parameters.json` file.
+  - The default deployment location is set to `North Europe`.
+
+This architectural design ensures scalability, security, and ease of deployment. It leverages modern technologies and best practices to provide a seamless experience for both developers and end-users.
+
+
 ## 4. Functional requirements
 ## 5. Interface requirements
 ## 6. Non-functional requirements
