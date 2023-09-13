@@ -23,19 +23,18 @@ The bank system is designed to be scalable, secure, and easy to deploy. It lever
 
 The bank system, as outlined in the provided GitHub repository, operates within certain constraints that are essential for its functionality and deployment:
 
-**Environment Configuration**: The backend system uses environment variables to determine its operational mode. It can run in:
-    - Local mode (`local`)
-    - Development mode (`dev`)
-    - GitHub CI mode (`ghci`)
-    - Production mode (default if none of the above)
+**Environment Configuration**: The backend system uses environment variables to determine its operational mode. It can run in:Local mode (`local`)
+* Development mode (`dev`)
+* GitHub CI mode (`ghci`)
+* Production mode (default if none of the above)
 
 **Database Constraints**: The backend system is designed to interact with a database, and specific environment variables such as `DBHOST`, `DBNAME`, `DBPASS`, and `DBUSER` are essential for its operation.
 
 **Infrastructure Constraints**:
-    - The system's infrastructure is designed for deployment on Azure.
-    - The application's backend (`ie-bank-api-dev`) runs on Python 3.11, while the frontend (`ie-bank-dev`) operates on Node 18 LTS.
-    - The infrastructure is set up to run in a `nonprod` environment by default, as indicated in the `dev.parameters.json` file.
-    - The default location for deployment is set to `North Europe`.
+* The system's infrastructure is designed for deployment on Azure.
+* The application's backend (`ie-bank-api-dev`) runs on Python 3.11, while the frontend (`ie-bank-dev`) operates on Node 18 LTS.
+* The infrastructure is set up to run in a `nonprod` environment by default, as indicated in the `dev.parameters.json` file.
+* The default location for deployment is set to `North Europe`.
 
 **Frontend Constraints**: The frontend of the application is developed using Vue.js and relies on specific libraries and configurations, including BootstrapVue.
 
