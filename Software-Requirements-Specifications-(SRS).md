@@ -1,3 +1,15 @@
+# Table of Contents
+
+- [1. Introduction](#1-introduction)
+- [2. Constraints](#2-constraints)
+- [3. General System Description](#3-general-system-description)
+- [4. Functional requirements](#4-functional-requirements)
+- [5. Interface requirements](#5-interface-requirements)
+- [6. Non-functional requirements](#6-non-functional-requirements)
+- [7. Software modelling](#7-software-modelling)
+- [8. Software Quality Assurance (SQA) requirements](#8-software-quality-assurance-sqa-requirements)
+
+
 ## 1. Introduction
 
 The bank system is a software solution developed to manage bank accounts in a streamlined and efficient manner.
