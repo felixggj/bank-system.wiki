@@ -320,6 +320,9 @@ This class model provides a foundational structure for managing bank accounts wi
 
 
 ### Database modelling
+
+The DFD below shows how data flows through the system:
+
 ![Detailed Data Flow Diagram](https://ummcsnegloedxcrwlucz.supabase.co/storage/v1/object/public/chatgpt-diagrams/2023-09-19/86aa0e64-53d4-4200-a161-0b80061157c9.png)
 
 
@@ -327,5 +330,40 @@ This class model provides a foundational structure for managing bank accounts wi
 
 ## 8. Software Quality Assurance (SQA) requirements
 
+### Quality Plan
 
-### Test plan
+While specific procedures might be defined in an organization's documentation, based on the repository, we can infer the following:
+
+- **Change Control**: Changes to the project scope are managed through pull requests on GitHub. Major changes require approval from lead developers or maintainers.
+
+- **Configuration Management**: Multiple development builds are tracked using Git branches. Stable versions are merged into the main branch.
+
+- **Release Control**: Before releasing software, it undergoes thorough testing. Verification ensures the software functions correctly, while validation ensures it meets requirements.
+
+- **Testing Description**: Testing is conducted at various levels, including unit testing and integration testing. Automated tests ensure code quality and functionality.
+
+- **Defect Tracking**: Defects are tracked using GitHub issues. Developers can report bugs, and they are addressed based on priority.
+
+### Test Plan
+
+- **Testing Approach**: The system undergoes unit tests for individual components and integration tests for overall functionality. Testing tools like `pytest` might be used.
+
+- **Testing Tasks to be Performed**: Tasks include testing CRUD operations for accounts, transaction processing, and error handling. Developers and QA teams share responsibilities.
+
+### Testing Schedule
+
+Testing milestones align with development sprints. Key milestones include the completion of unit tests, integration tests, and regression tests.
+
+### Documentation Plan
+
+- **Planned Documentation**: The repository includes README files for setup and usage. Additional documentation might include API documentation, design documents, and user manuals. The main source of documentation will be this document, the Software Requirements Specifications.
+
+- **Documentation Schedule**: Documentation updates align with feature releases. Developers are responsible for updating relevant documentation when introducing or modifying features.
+
+### Delivery, Installation, and Acceptance
+
+- **Installation**: Users can set up the system locally following the provided README instructions. For production deployment, infrastructure-as-code files for Azure are provided.
+
+- **Usability**: The frontend is designed to be user-friendly, with intuitive interfaces for account management and transactions.
+
+- **Acceptance**: The system is considered ready for production when it passes all tests, meets performance benchmarks, and receives approval from stakeholders.
