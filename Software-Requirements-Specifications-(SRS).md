@@ -200,6 +200,58 @@ Even if this bank system is not used in interfaces with external hardware device
 
 
 ## 6. Non-functional requirements
+
+
+### Security
+
+- **Authentication**: The system should have a secure authentication mechanism to ensure that only authorized users can access their bank accounts.
+  
+- **Authorization**: Once authenticated, users should have specific permissions based on their roles, ensuring they can only perform actions they are authorized to.
+
+### Availability
+
+The system should be available 24/7, with scheduled maintenance windows preferably during off-peak hours to minimize disruption to users.
+
+### Reliability
+
+The bank system should process transactions correctly and completely. It should have a high probability of successful operation without unexpected terminations or errors.
+
+### Recoverability
+
+In the event of system failures, the system should be able to recover to its last known good state. Data backups should be regularly taken, and there should be mechanisms in place for data restoration.
+
+### Business Continuity
+
+In case of catastrophic events, the system should have a business continuity plan that ensures:
+- Resumption of critical functions within an acceptable timeframe.
+- Protection and recovery of sensitive data.
+- Minimal disruption to users.
+
+### Maintenance and Support
+
+- **Maintenance**: Regular updates should be scheduled to ensure the system is up-to-date with the latest security patches and feature enhancements.
+  
+- **Support**: A dedicated support team should be available to address user queries, issues, and provide technical assistance.
+
+### Performance, Capacity, and Scalability
+
+- **Performance**: The system should be able to handle a large number of simultaneous users without performance degradation.
+  
+- **Capacity**: Based on current data:
+  - Support for at least 10,000 simultaneous users.
+  - Handle up to 1 million bank account entries.
+  
+- **Scalability**: As the user base grows, the system should be scalable to accommodate increased transaction volumes. It should be designed to handle at least a 20% growth in business transactions annually for the next 3-5 years.
+
+### Technical Reviews, Audits, and Walk-Through
+
+- **Review Meetings**: Scheduled quarterly to assess system performance, security, and user feedback.
+  
+- **Technical Reviews**: Conducted semi-annually to evaluate code quality, system architecture, and adherence to best practices.
+  
+- **Pass/Fail Criteria**: Based on system uptime, performance metrics, security audits, and user satisfaction scores.
+
+
 ### System maintenance and support
 ## 7. Software modelling
 ### Use Case and Sequential model
