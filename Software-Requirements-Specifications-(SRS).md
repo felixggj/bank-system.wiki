@@ -296,6 +296,36 @@ Given the bank system's primary functionality revolves around account management
 
 
 ### Class model
+
+The bank system's primary data structure revolves around the concept of an `Account`. Here's a breakdown of the class model:
+
+#### Class: Account
+
+**Attributes**:
+- **id**: A unique identifier for each account.
+- **name**: The name associated with the account.
+- **account_number**: A unique 20-digit number assigned to the account.
+- **balance**: The current balance of the account, initialized to 0.0 by default.
+- **currency**: The currency type for the account, defaulting to "€".
+- **status**: The status of the account, defaulting to "Active".
+- **created_at**: The timestamp indicating when the account was created.
+
+**Methods**:
+- **__repr__**: Returns a string representation of the account, primarily the account number.
+- **__init__**: Initializes the account with a name and currency. It also generates a random 20-digit account number and sets the default values for balance and status.
+
+This class model provides a foundational structure for managing bank accounts within the system. It encapsulates the essential attributes and behaviours associated with a bank account.
+
+<img src="https://ummcsnegloedxcrwlucz.supabase.co/storage/v1/object/public/chatgpt-diagrams/2023-09-19/457a6013-4356-4e5f-83fd-b9d66342a939.png" alt="Account Class Diagram" width="40%">
+
+
 ### Database modelling
+![Detailed Data Flow Diagram](https://ummcsnegloedxcrwlucz.supabase.co/storage/v1/object/public/chatgpt-diagrams/2023-09-19/86aa0e64-53d4-4200-a161-0b80061157c9.png)
+
+
+
+
 ## 8. Software Quality Assurance (SQA) requirements
+
+
 ### Test plan
