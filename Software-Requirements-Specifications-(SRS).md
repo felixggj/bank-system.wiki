@@ -125,7 +125,80 @@ The bank system is a comprehensive solution designed to manage bank accounts. Wh
 
 
 ## 4. Functional requirements
+
+### Business Functions
+
+**Account Management**: The system allows users to create, read, update, and delete bank accounts.
+
+**Transaction Management**: Users can view transaction histories and perform fund transfers between accounts.
+
+### Engineering Algorithms and Business Rules
+
+- The system uses standard CRUD operations for account management.
+- Transactions are timestamped and recorded in the order they occur.
+- Fund transfers between accounts are atomic to ensure data consistency.
+
+### Sources of Inputs
+
+- **Manual Data Entry**: Users can input data through the frontend interface, such as creating a new account or initiating a transaction.
+- **Backend API**: The frontend fetches data from the backend through API calls.
+
+### Input Validity and Validation
+
+- Inputs for account creation, such as account number and user details, are validated for format and uniqueness.
+- Transaction amounts are checked for validity, ensuring they don't result in negative balances.
+
+### Processing Requirements
+
+- **Validity Checks**: Before processing transactions, the system checks for sufficient funds and valid account numbers.
+- **Sequence of Operations**: Transactions are processed in the order they are received.
+- **Error Handling**: In case of invalid inputs or system errors, appropriate error messages are displayed to the user.
+- **Degraded Operations**: In case of system failures, the recovery mode ensures data integrity and availability.
+
+### Outputs
+
+- **Account Details**: Users can view their account details, including balance and transaction history.
+- **Transaction Receipts**: After each transaction, users receive a detailed receipt.
+
+### Requirements Traceability Matrix (RTM)
+
+| Requirement ID | Description                          | Source File/Module       |
+|----------------|--------------------------------------|--------------------------|
+| FR-01          | Account Creation                     | `backend/iebank_api/routes.py` |
+| FR-02          | Transaction Management               | `backend/iebank_api/routes.py` |
+| FR-03          | Input Validation                     | `backend/iebank_api/models.py` |
+| FR-04          | Error Handling                       | `backend/iebank_api/routes.py` |
+| FR-05          | Display Account Details              | `frontend/src/App.vue`   |
+| FR-06          | Display Transaction Receipts         | `frontend/src/App.vue`   |
+
+The RTM helps in ensuring that each functional requirement is implemented and can be traced back to its source in the software.
+
+
 ## 5. Interface requirements
+
+The bank system interfaces with both users and potentially external systems or hardware devices. Here are the major interfaces:
+
+### User Interfaces
+
+**Frontend Web Interface**: The primary interface for users. Developed using Vue.js, it provides an interactive platform for users to manage their bank accounts. This interface allows users to:
+- Create, view, update, and delete bank accounts.
+- Initiate and view transactions.
+- View account details and transaction history.
+
+### External Interfaces
+
+**Backend API Interface**: The frontend communicates with the backend through a set of API endpoints. This interface facilitates:
+- Fetching account details.
+- CRUD operations on bank accounts.
+- Transaction management.
+
+**Database Interface**: The backend system interfaces with a database to store and retrieve information related to bank accounts and transactions. It uses SQLAlchemy for database operations, ensuring a seamless interaction with the database.
+
+**Infrastructure Interface**: The system interfaces with Azure for deployment. The infrastructure-as-code files, defined using Bicep, specify the resources and configurations required for deploying the application on Azure.
+
+Even if this bank system is not used in interfaces with external hardware devices or other application systems, the above interfaces will always be crucial for the operation and deployment of the bank system.
+
+
 ## 6. Non-functional requirements
 ### System maintenance and support
 ## 7. Software modelling
