@@ -251,10 +251,38 @@ In case of catastrophic events, the system should have a business continuity pla
   
 - **Pass/Fail Criteria**: Based on system uptime, performance metrics, security audits, and user satisfaction scores.
 
-
-### System maintenance and support
 ## 7. Software modelling
+
 ### Use Case and Sequential model
+
+Given the bank system's primary functionality revolves around account management and transactions, let's consider a use case for "Account Creation".
+
+#### Use Case Name: Create Account
+
+**Summary**: To enable users to manage their finances, they must first create a bank account. This use case outlines the steps involved in account creation.
+
+**Basic Flow**:
+1. The use case starts when a user indicates the desire to create a new bank account.
+2. The system requests essential details like name, email, and initial deposit amount.
+3. The user provides the required details.
+4. The system checks if an account with the provided email already exists.
+5. If not, the system creates a new bank account, assigns an account number, and initializes it with the provided deposit amount.
+6. The system confirms successful account creation and displays the account number to the user.
+
+**Alternative Flows**:
+- **Step 4**: If an account with the provided email already exists, the system displays an error message, and the use case returns to step 2.
+  
+**Extension Points**: None for this use case.
+
+**Preconditions**: The user does not have an existing account with the provided email.
+
+**Postconditions**: The user now has a bank account and can perform transactions.
+
+**Business Rules**:
+- Each user can have multiple bank accounts, but each account must have a unique email associated with it.
+- The initial deposit amount should be greater than a predefined minimum value.
+
+
 ### Class model
 ### Database modelling
 ## 8. Software Quality Assurance (SQA) requirements
