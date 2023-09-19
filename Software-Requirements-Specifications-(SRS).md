@@ -1,49 +1,77 @@
 ## 1. Introduction
 
-This bank system is a comprehensive solution designed to manage bank accounts. It is structured into three main components:
+The bank system is a software solution developed to manage bank accounts in a streamlined and efficient manner.
 
-#### Backend
-This is the core of the system, responsible for handling the business logic, data models, and API routes. It is built using Flask, a lightweight Python web framework. The backend is further divided into:
-- **iebank_api**: This module contains the main application initialization, data models for the bank accounts, and the API routes for CRUD operations on these accounts.
-- **tests**: This module contains both functional and unit tests to ensure the reliability and correctness of the system.
+### Why the Software is Being Developed
 
-#### Frontend
-This component provides the user interface for the bank system. It is developed using Vue.js, a progressive JavaScript framework. The frontend contains:
-- **App.vue**: The main Vue component that serves as the entry point for the application.
-- **router**: This module manages the routing for the application, directing users to the appropriate components based on the URL.
+The software is designed to bridge the gap between traditional banking systems and modern web-based applications. With the rise of digital banking, there's a need for a system that is both robust and user-friendly. This bank system aims to provide a seamless experience for users while ensuring secure and efficient management of bank accounts.
 
-#### Infrastructure
-This component contains the infrastructure-as-code files, which are essential for deploying the application to cloud platforms, specifically Azure. The infrastructure is defined using Bicep, a domain-specific language for deploying Azure resources declaratively. The main files include:
-- **app-service.bicep**: This file defines the Azure App Service resources required to host both the frontend and backend components of the bank system.
-- **dev.parameters.json**: This file contains the parameters for deploying the infrastructure in a development environment.
+### Most Important Features and Capabilities
 
-The bank system is designed to be scalable, secure, and easy to deploy. It leverages modern technologies and best practices to ensure a seamless experience for both developers and end-users.
+- **Backend System**: Built using Flask, it manages the business logic, data models, and API routes. It supports CRUD operations for bank accounts and is equipped to handle different operational modes based on environment variables.
+  
+- **Frontend Interface**: Developed using Vue.js, it provides an interactive user interface for managing bank accounts. It integrates BootstrapVue for enhanced UI components and VueRouter for efficient route management.
+  
+- **Infrastructure**: Designed for deployment on Azure, the infrastructure is defined using Bicep. It specifies the resources required for both frontend and backend components and supports different environment configurations.
+
+### Objectives
+
+The primary objective of this software project is to offer a comprehensive banking system that:
+- Provides a modern, web-based interface for users.
+- Ensures secure and efficient management of bank accounts.
+- Is scalable and easy to deploy on cloud platforms, specifically Azure.
+- Adheres to best practices in software development, ensuring reliability and maintainability.
+
+In summary, the decision to develop this particular type of software stems from the need for a modern banking system that aligns with current technological advancements while ensuring security and user satisfaction.
+
 
 ## 2. Constraints
 
-The bank system, as outlined in the provided GitHub repository, operates within certain constraints that are essential for its functionality and deployment:
+Constraints are conditions outside the control of the project that limit the design alternatives. For the bank system, the following high-level constraints have been identified:
 
-**Environment Configuration**: The backend system uses environment variables to determine its operational mode. It can run in:
-* Local mode (`local`)
-* Development mode (`dev`)
-* GitHub CI mode (`ghci`)
-* Production mode (default if none of the above)
+### Standards Imposed on the Solution
 
-**Database Constraints**: The backend system is designed to interact with a database, and specific environment variables such as `DBHOST`, `DBNAME`, `DBPASS`, and `DBUSER` are essential for its operation.
+- **Backend**: The backend system is developed using Flask and relies on SQLAlchemy for database operations. It also uses CORS for handling cross-origin requests.
 
-**Infrastructure Constraints**:
-* The system's infrastructure is designed for deployment on Azure.
-* The application's backend (`ie-bank-api-dev`) runs on Python 3.11, while the frontend (`ie-bank-dev`) operates on Node 18 LTS.
-* The infrastructure is set up to run in a `nonprod` environment by default, as indicated in the `dev.parameters.json` file.
-* The default location for deployment is set to `North Europe`.
+- **Frontend**: The frontend is developed using Vue.js, with BootstrapVue integrated for UI components.
 
-**Frontend Constraints**: The frontend of the application is developed using Vue.js and relies on specific libraries and configurations, including BootstrapVue.
+- **Infrastructure**: The infrastructure is designed for deployment on Azure, defined using Bicep.
 
-**Backend Constraints**: The backend system is developed using Flask and relies on SQLAlchemy for database operations. It also uses CORS for handling cross-origin requests.
+### Schedule
 
-**Testing Constraints**: The system has both functional and unit tests. The functional tests focus on route responses, while the unit tests ensure the correct creation of bank accounts.
+The project's development and deployment schedule might be constrained by milestones, release dates, or other external factors.
 
-These constraints provide a framework within which the bank system operates and are essential for its correct functionality and deployment. It's crucial for DevOps and Software Engineers to be aware of these constraints to ensure the successful deployment and operation of the system.
+### Budget
+
+While the exact budget cannot be easily estimated, it's essential to consider the costs associated with cloud deployment, especially on platforms like Azure.
+
+### Preferred Software Programming Language(s)
+
+The primary programming languages used are:
+- **Backend**: Python (Flask framework)
+- **Frontend**: JavaScript (Vue.js framework)
+
+### Required Development Tools
+
+- **Backend**: Flask, SQLAlchemy
+- **Frontend**: Vue.js, BootstrapVue
+- **Infrastructure**: Bicep for Azure deployment
+
+### Handling of Security Requirements
+
+- The backend system uses environment variables for configuration, which can include sensitive information like database credentials.
+- The infrastructure files indicate the use of secure parameters, especially for database-related configurations.
+
+### Potential Risks
+
+- **Database Security**: Ensuring the security of the database, given that it contains sensitive bank account information.
+- **Deployment**: Potential issues during deployment to Azure, especially if configurations are not set correctly.
+
+### Policy and Regulation
+
+The system must adhere to banking regulations and data protection policies, especially when handling user data and transactions.
+
+In summary, these constraints provide a framework within which the bank system operates. It's crucial for developers, DevOps, and Software Engineers to be aware of these constraints to ensure the successful development, deployment, and operation of the system.
 
 
 ## 3. General System Description
