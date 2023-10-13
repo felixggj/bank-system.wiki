@@ -133,7 +133,7 @@ The bank system is a comprehensive solution designed to manage bank accounts. Wh
   
 - **Reports**: Error logs and system reports are generated to monitor system health and performance.
   
-- **Review Standards**: Code reviews are conducted before merging changes to the main branch to ensure code quality and functionality.
+- **Review Standards & Git Branching Strategy**: Mandatory pull requests alongside code reviews are conducted before merging changes to the main branch to ensure code quality and functionality. Another branch rule for the `main` branch is to require working deployments in other branches before merging them to `main`. 
 
 
 ## 4. Functional requirements
