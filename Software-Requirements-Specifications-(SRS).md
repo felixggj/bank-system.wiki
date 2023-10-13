@@ -352,14 +352,14 @@ While specific procedures might be defined in an organization's documentation, b
 
 #### Functional Tests
 
-THe folllwing two functional tests were added aside from the base given ones:
+**The following two functional tests were added aside from the base given ones:**
 
-##### 1. `test_update_account(testing_client)`
+1. `test_update_account(testing_client)`
 This test is designed to validate the functionality of updating an account in the Flask application. Initially, an account is created with certain attributes (name, country, and currency). The test then performs a `PUT` request to the `/accounts/<id>` endpoint, aiming to update the name of the account with ID `1`. The assertion checks that the response status code is `200`, indicating a successful update. This test ensures that:
 - The API endpoint for updating an account (`PUT /accounts/<id>`) is **functioning correctly**.
 - The account data can be **updated** and is **processed** successfully by the server.
 
-##### 2. `test_delete_account(testing_client)`
+2. `test_delete_account(testing_client)`
 This test aims to validate the deletion functionality of an account in the Flask application. Similar to the previous test, an account is first created. The test then performs a `DELETE` request to the `/accounts/<id>` endpoint, intending to delete the account with ID `1`. The assertion checks that the response status code is `200`, indicating a successful deletion. This test ensures that:
 - The API endpoint for deleting an account (`DELETE /accounts/<id>`) is **functioning correctly**.
 - The account data can be **deleted** and is **processed** successfully by the server.
@@ -371,12 +371,12 @@ Both functional tests are crucial in validating that the API endpoints for updat
 
 **The following two unit tests were added apart from the base ones:**
 
-##### 1. `test_update_account_status()`
+1. `test_update_account_status()`
 This test focuses on the **status attribute** of the `Account` model. Initially, an account instance is created and the test asserts that its default status is "Active". Subsequently, the status is updated to "Inactive" and the test asserts that this change is accurately reflected in the model. Essentially, this test ensures that:
 - The `status` attribute can be **updated** correctly.
 - The updated status can be **retrieved** accurately from the model.
 
-##### 2. `test_update_account_balance()`
+2. `test_update_account_balance()`
 This test is centered around the **balance attribute** of the `Account` model. An account instance is created and the test asserts that its initial balance is `0.0`. After updating the account balance to `100.0`, the test asserts that this new balance is accurately reflected in the model. In essence, this test verifies that:
 - The `balance` attribute can be **updated** correctly.
 - The updated balance can be **retrieved** accurately from the model.
