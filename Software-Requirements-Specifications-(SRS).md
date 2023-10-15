@@ -103,12 +103,10 @@ The bank system is a comprehensive solution designed to manage bank accounts. Wh
 - **Environments**:
   - **Local**: For local development and testing.
   - **Development (`dev`)**: For staging and pre-production testing.
-  - **GitHub CI (`ghci`)**: For continuous integration and testing. 
-  - **Production**: For live deployment and user access.
+  - **Production (UAT)**: For live deployment and user access.
 
 - **Modes**:
   - **Normal**: Regular operation with full functionality.
-  - **Recovery**: In case of failures, ensuring data integrity and availability.
   - **Debug**: For identifying and resolving issues.
 
 ### User Characteristics
@@ -123,7 +121,6 @@ The bank system is a comprehensive solution designed to manage bank accounts. Wh
 
 - **Normal Operation**: Users access the frontend to manage their bank accounts. The frontend communicates with the backend to fetch or update data. The backend interacts with the database to store or retrieve information.
   
-- **Disaster Mode**: In case of a system failure, the recovery mode ensures data integrity and availability. Regular backups and data redundancy measures are in place to handle such scenarios.
 
 ### Standards, Procedures, and Processes Used in this Project
 
@@ -307,6 +304,7 @@ The bank system's primary data structure revolves around the concept of an `Acco
 - **account_number**: A unique 20-digit number assigned to the account.
 - **balance**: The current balance of the account, initialized to 0.0 by default.
 - **currency**: The currency type for the account, defaulting to "€".
+- **country**: The country where the bank account is based.
 - **status**: The status of the account, defaulting to "Active".
 - **created_at**: The timestamp indicating when the account was created.
 
