@@ -103,7 +103,7 @@ The bank system is a comprehensive solution designed to manage bank accounts. Wh
 - **Environments**:
   - **Local**: For local development and testing.
   - **Development (`dev`)**: For staging and pre-production testing.
-  - **Production (UAT)**: For live deployment and user access.
+  - **Production (`uat`)**: For live deployment and user access.
 
 - **Modes**:
   - **Normal**: Regular operation with full functionality.
